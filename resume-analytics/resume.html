@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume analytics</title>
     <link rel="stylesheet" href="resume.css">
+    <script src="resume.js" defer></script>
 </head>
 <body>
     <div class="container">
@@ -15,22 +16,22 @@
     <section class="cards">
         <div class="card">
            <h2>ATS Score</h2>
-           <h3>92%</h3>
+           <h3 id="atsScore"></h3>
            <p>Excellent resume score</p>
         </div>
         <div class="card">
             <h2>Resume Ranking</h2>
-            <h3>Top 15</h3>
+            <h3 id="ranking"></h3>
             <p>Among All Students</p>
         </div>
         <div class="card">
               <h2>Total Resumes</h2>
-            <h3>520</h3>
+            <h3 id="totalResumes"></h3>
             <p>Uploaded Successfully</p>
         </div>
         <div class="card">
             <h2>Approved</h2>
-            <h3>480</h3>
+            <h3 id="approved"></h3>
             <p>HR Verified</p>
         </div>
     </section>
@@ -73,8 +74,11 @@
                 <li>JavaScript ⭐⭐⭐ </li>
                 <li>React ⭐⭐⭐</li>
             </ul>
+            </div>
     </section>
     </div>
+    <button onclick="viewReport()">View Report</button>
+<button onclick="downloadReport()">Download Report</button>
 </body>
 </html>  
           

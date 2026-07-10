@@ -36,6 +36,7 @@ header p{
     border-radius:10px;
     text-align:center;
    box-shadow:0 0 10px rgba(0,0,0,0.1);
+   
 }
 .card h2{
     color:#003366;
@@ -45,6 +46,9 @@ header p{
     color:#0077cc;
     font-size:30px;
     margin-bottom:10px;
+}
+.card p{
+    color:#666;
 }
 .report{
     display:grid;
@@ -77,7 +81,16 @@ table th{
 ul{
     list-style:none;
 }
+button{
+    background:#003366;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin:20px 10px;
 
+}
 ul li{
     padding:12px;
     border-bottom:1px solid #ddd;
@@ -86,4 +99,32 @@ ul li{
 .box:hover{
     transform:translateY(-5px);
     transition:0.3s;
+}
+button:hover{
+    background:#0055aa;
+}
+body {
+    background: #f2f4f8;
+    text-align: center;
+}
+
+.container {
+    text-align: left;
+}
+
+button {
+    background: #003366;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 20px 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0055aa;
+    transform: scale(1.05);
 }
