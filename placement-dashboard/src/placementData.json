@@ -1,0 +1,46 @@
+{
+  "kpis": {
+    "placementPercentage": 78,
+    "eligibleStudents": 642,
+    "placedStudents": 501,
+    "companyVisits": 34,
+    "avgSalary": 6.4,
+    "highestSalary": 42
+  },
+  "departmentData": [
+    { "dept": "CSE", "eligible": 180, "placed": 158 },
+    { "dept": "IT", "eligible": 120, "placed": 101 },
+    { "dept": "ECE", "eligible": 140, "placed": 98 },
+    { "dept": "EEE", "eligible": 90, "placed": 61 },
+    { "dept": "MECH", "eligible": 70, "placed": 44 },
+    { "dept": "CIVIL", "eligible": 42, "placed": 21 }
+  ],
+  "salaryTrend": [
+    { "month": "Feb", "avg": 5.1 },
+    { "month": "Mar", "avg": 5.4 },
+    { "month": "Apr", "avg": 5.8 },
+    { "month": "May", "avg": 6.0 },
+    { "month": "Jun", "avg": 6.2 },
+    { "month": "Jul", "avg": 6.4 }
+  ],
+  "interviewFunnel": [
+    { "name": "Applied", "value": 642, "color": "#93A5C4" },
+    { "name": "Shortlisted", "value": 410, "color": "#5B7FB5" },
+    { "name": "Interviewed", "value": 298, "color": "#2F5586" },
+    { "name": "Offered", "value": 501, "color": "#1B3A63" }
+  ],
+  "upcomingDrives": [
+    { "company": "Zoho Corp", "role": "Software Engineer", "date": "12 Jul", "eligible": "CSE, IT", "status": "Confirmed" },
+    { "company": "TCS", "role": "Systems Engineer", "date": "15 Jul", "eligible": "All Depts", "status": "Confirmed" },
+    { "company": "Wipro HP", "role": "Analyst", "date": "18 Jul", "eligible": "CSE, ECE", "status": "Pending" },
+    { "company": "Cognizant", "role": "GenC", "date": "22 Jul", "eligible": "All Depts", "status": "Confirmed" },
+    { "company": "Freshworks", "role": "Product Intern", "date": "25 Jul", "eligible": "CSE, IT", "status": "Pending" }
+  ],
+  "topRecruiters": [
+    { "company": "TCS", "hires": 96 },
+    { "company": "Infosys", "hires": 74 },
+    { "company": "Zoho", "hires": 52 },
+    { "company": "Cognizant", "hires": 48 },
+    { "company": "Wipro", "hires": 39 }
+  ]
+}
