@@ -1,10 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Company dashboard</title>
+    <meta charset="UTF-8">
+    <title>Company Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        .company-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+        }
+        .logo-circle {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #2c3e50;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .company-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .company-industry {
+            color: #777;
+            font-size: 15px;
+        }
+        .section {
+            margin-top: 25px;
+        }
+        .section h3 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        .services-list {
+            list-style: none;
+            padding: 0;
+        }
+        .services-list li {
+            background-color: #f0f4f8;
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            border-radius: 6px;
+            color: #333;
+        }
+        .founders {
+            display: flex;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        .founder-card {
+            background-color: #f9f9f9;
+            padding: 12px 18px;
+            border-radius: 8px;
+            border-left: 4px solid #2c3e50;
+        }
+    </style>
 </head>
 <body>
 
+    <div class="navbar">Company Dashboard</div>
+
+    <div class="container">
+        <div class="company-header">
+            <div class="logo-circle">CS</div>
+            <div>
+                <div class="company-name">Combo Square</div>
+                <div class="company-industry">Branding & Design Agency</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>About</h3>
+            <p>Combo Square is a branding agency offering designing and editing services to help businesses build a strong visual identity.</p>
+        </div>
+
+        <div class="section">
+            <h3>Services Offered</h3>
+            <ul class="services-list">
+                <li>Branding & Corporate Identity</li>
+                <li>Graphic Designing</li>
+                <li>Photo & Video Editing</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>Founders</h3>
+            <div class="founders">
+                <div class="founder-card">Thowfeek — Founder</div>
+                <div class="founder-card">Naze — Co-Founder</div>
+            </div>
+        </div>
+    </div>
+
 </body>
-</html>    
+</html>
           
